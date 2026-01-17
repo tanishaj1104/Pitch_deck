@@ -1,0 +1,19 @@
+deck_builder/
+│
+├── app.py                # entry point
+├── config.py             # constants
+│
+├── ingestion/
+│   ├── pdf_loader.py     # PDF → text
+│   ├── cleaner.py        # text cleaning
+│   └── chunker.py        # chunking logic
+│
+├── extraction/
+│   ├── extractor.py     # AI fact extraction
+│   └── merger.py        # merge chunk outputs
+│
+├── generation/
+│   ├── deck_writer.py   # final deck text
+│
+└── utils/
+    └── helpers.py

@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Investor Deck - DummyTech</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: white;
+            padding: 40px;
+            color: #333;
+        }
+        
+        .deck-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+        }
+        
+        .header {
+            grid-column: 1 / -1;
+            border-bottom: 4px solid #00BCD4;
+            padding-bottom: 20px;
+            margin-bottom: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+        }
+        
+        .header h1 {
+            font-size: 48px;
+            color: #003366;
+            font-weight: bold;
+        }
+        
+        .header-subtitle {
+            font-size: 14px;
+            color: #666;
+            margin-top: 5px;
+        }
+        
+        .header-date {
+            text-align: right;
+            font-size: 12px;
+            color: #999;
+        }
+        
+        .section {
+            padding: 20px;
+            border-left: 5px solid #00BCD4;
+            background: #f9f9f9;
+            break-inside: avoid;
+        }
+        
+        .section.problem {
+            border-left-color: #FF6600;
+        }
+        
+        .section.solution {
+            border-left-color: #4CAF50;
+        }
+        
+        .section.market {
+            border-left-color: #9C27B0;
+        }
+        
+        .section.team {
+            border-left-color: #E91E63;
+        }
+        
+        .section.financials {
+            border-left-color: #2196F3;
+        }
+        
+        .section h3 {
+            font-size: 14px;
+            font-weight: bold;
+            color: #003366;
+            text-transform: uppercase;
+            margin-bottom: 12px;
+            letter-spacing: 1px;
+        }
+        
+        .section p {
+            font-size: 12px;
+            line-height: 1.6;
+            color: #555;
+            margin-bottom: 8px;
+        }
+        
+        .section ul {
+            margin-left: 15px;
+            margin-top: 8px;
+        }
+        
+        .section li {
+            font-size: 11px;
+            line-height: 1.5;
+            color: #666;
+            margin-bottom: 5px;
+            list-style-type: disc;
+        }
+        
+        .section li:before {
+            content: "■ ";
+            color: #00BCD4;
+            font-weight: bold;
+            margin-right: 6px;
+        }
+        
+        .section.problem li:before {
+            color: #FF6600;
+        }
+        
+        .section.solution li:before {
+            color: #4CAF50;
+        }
+        
+        .section.market li:before {
+            color: #9C27B0;
+        }
+        
+        .section.team li:before {
+            color: #E91E63;
+        }
+        
+        .section.financials li:before {
+            color: #2196F3;
+        }
+        
+        .sidebar {
+            grid-column: 1 / -1;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            margin-top: 20px;
+            padding-top: 20px;
+            border-top: 2px solid #eee;
+        }
+        
+        .sidebar-item {
+            background: #f0f8ff;
+            padding: 15px;
+            border-radius: 4px;
+            text-align: center;
+        }
+        
+        .sidebar-label {
+            font-size: 10px;
+            color: #999;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 5px;
+        }
+        
+        .sidebar-value {
+            font-size: 18px;
+            font-weight: bold;
+            color: #00BCD4;
+        }
+        
+        .footer {
+            grid-column: 1 / -1;
+            text-align: center;
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid #ddd;
+            font-size: 10px;
+            color: #999;
+        }
+        
+        @media print {
+            body {
+                padding: 0;
+            }
+            .deck-container {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="deck-container">
+        <div class="header">
+            <div>
+                <h1>DummyTech</h1>
+                <div class="header-subtitle">Investor Teaser Deck</div>
+            </div>
+            <div class="header-date">
+                <div>January 2026</div>
+            </div>
+        </div>
+        
+        <!-- Company Introduction -->
+        <div class="section">
+            <h3>Company</h3>
+            <p>Company Introduction</p>
+<p>DummyTech is a pioneering technology startup dedicated to empowering small and medium-sized businesses through innovative solutions. Our focus is on developing intelligent automation tools that drive efficiency and growth. Key highlights of our company include:</p>
+<ul>
+<li>We cater specifically to the needs of small and medium-sized businesses</li>
+<li>Our expertise lies in building intelligent automation tools</li>
+<li>Our solutions are designed to enhance operational efficiency and foster business expansion</li>
+</ul>
+        </div>
+        
+        <!-- Problem -->
+        <div class="section problem">
+            <h3>Problem</h3>
+            <p>Operational Inefficiencies in Small and Mid-Sized Businesses</p>
+<p>Small and mid-sized businesses face significant challenges in their day-to-day operations, hindering their ability to scale and grow. Key pain points include:</p>
+<ul>
+<li>Manual and repetitive tasks that divert resources away from strategic initiatives</li>
+<li>Disconnected tools for finance, sales, and operations, leading to inefficiencies and increased costs</li>
+<li>High costs associated with enterprise software, coupled with a lack of data-driven decision-making capabilities, further exacerbating operational inefficiencies</li>
+</ul>
+        </div>
+        
+        <!-- Solution -->
+        <div class="section solution">
+            <h3>Solution</h3>
+            <p>Solution</p>
+<p>DummyTech offers a comprehensive solution to streamline business operations. By providing a unified platform, we enable companies to simplify their processes and improve efficiency. The key features of our solution include:</p>
+<ul>
+<li>A single cloud-based automation platform</li>
+<li>Integration of workflows, analytics, finance, inventory, and CRM into one system</li>
+<li>A unified system to manage all aspects of business operations</li>
+</ul>
+        </div>
+        
+        <!-- Market -->
+        <div class="section market">
+            <h3>Market</h3>
+            <p>The market for business automation and Software as a Service (SaaS) presents a significant opportunity for growth and investment. Key characteristics of this market include:</p>
+<ul>
+<li>The global business automation and SaaS market is valued in the hundreds of billions of dollars.</li>
+<li>This market is experiencing rapid growth, driven by increasing demand for efficient and automated business solutions.</li>
+<li>The large market size and rapid growth rate make it an attractive space for investors looking to capitalize on emerging trends and technologies.</li>
+</ul>
+        </div>
+        
+        <!-- Team -->
+        <div class="section team">
+            <h3>Team</h3>
+            <p>Our experienced leadership team drives the vision and strategy of our company, supported by a talented and dedicated group of professionals. Key team members include:</p>
+<ul>
+<li>Alice Smith, CEO &amp; Co-founder, who leads the company's overall direction and growth</li>
+<li>Bob Lee, CTO &amp; Co-founder, who oversees the development and implementation of our technology</li>
+<li>Our team consists of 25 employees, working together to achieve our goals and drive success</li>
+</ul>
+        </div>
+        
+        <!-- Financials -->
+        <div class="section financials">
+            <h3>Financials</h3>
+            <p>Financials</p>
+<p>Our subscription-based SaaS model provides a predictable and recurring revenue stream. Key financial highlights include:</p>
+<ul>
+<li>Monthly and annual plans offer flexibility to our customers, allowing us to capture a wide range of market demand.</li>
+<li>The subscription-based approach enables us to generate consistent revenue, driving business stability and growth.</li>
+<li>With a clear and transparent pricing structure, we are well-positioned to scale our operations and deliver long-term value to our investors.</li>
+</ul>
+        </div>
+        
+        <!-- Conclusion (spans full width) -->
+        <div class="section" style="grid-column: 1 / -1;">
+            <h3>Conclusion</h3>
+            <p>In conclusion, DummyTech is poised to revolutionize the industry with its innovative approach. The key highlights of our vision include:</p>
+<ul>
+<li>Building the future of business automation through cutting-edge technology</li>
+<li>Enabling businesses to streamline operations and improve efficiency</li>
+<li>Creating a new standard for the industry, driven by DummyTech's forward-thinking approach</li>
+</ul>
+        </div>
+        
+        <!-- Key Metrics Sidebar -->
+        <div class="sidebar">
+            <div class="sidebar-item">
+                <div class="sidebar-label">Funding Raised</div>
+                <div class="sidebar-value">Funding Raised
+Our company has successfully secured significant funding to drive growth and expansion. Key highlights of our funding include:
+* Total funding raised: $12M
+* This investment will be utilized to fuel our strategic initiatives and accelerate business development
+* The funding demonstrates confidence in our company's potential for long-term success and scalability</div>
+            </div>
+            <div class="sidebar-item">
+                <div class="sidebar-label">Status</div>
+                <div class="sidebar-value">Economic</div>
+            </div>
+            <div class="sidebar-item">
+                <div class="sidebar-label">Stage</div>
+                <div class="sidebar-value">Early</div>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <p>This document contains confidential information intended for authorized recipients only.</p>
+        </div>
+    </div>
+</body>
+</html>
